@@ -1,0 +1,196 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto&family=Michroma&display=swap'); /* Fonte futurista */
+
+:root {
+    /* Cores Cyberpunk Neon */
+    --preto-fundo: #10002B; /* Fundo principal escuro */
+    --roxo-principal: #6A0DAD; /* Roxo Escuro */
+    --azul-neon: #00F0FF; /* Azul ciano/elétrico */
+    --magenta-neon: #E0115F; /* Magenta vibrante */
+    --branco-brilho: #F0F0F0;
+    
+    /* Fontes */
+    --roboto: 'Roboto', sans-serif;
+    --michroma: 'Michroma', sans-serif; /* Fonte futurista para títulos */
+}
+
+/* --- Global --- */
+* {
+    font-weight: 400;
+}
+
+body {
+    color: var(--branco-brilho);
+    background-color: var(--preto-fundo);
+    font-family: var(--roboto);
+}
+
+.conteudo {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* --- Títulos e Cabeçalho --- */
+.titulo-principal {
+    font-family: var(--michroma); /* Título futurista */
+    font-size: 36px;
+    color: var(--azul-neon); /* Azul Neon */
+    text-shadow: 0 0 10px var(--azul-neon); /* Efeito neon */
+}
+
+.titulo-secundario {
+    font-size: 20px;
+}
+
+.conteudo-titulo {
+    text-align: center;
+    margin-top: 80px;
+}
+
+/* --- Campo de Nickname Sugerido --- */
+.conteudo-senha {
+    margin-top: 80px;
+    background: var(--roxo-principal); /* Fundo Roxão */
+    padding: 24px;
+    border: 3px solid var(--azul-neon); /* Borda Azul Neon */
+    box-shadow: 0 0 15px var(--azul-neon); /* Brilho */
+}
+
+#campo-senha {
+    background-color: var(--roxo-principal);
+    border: none;
+    color: var(--branco-brilho);
+    font-family: var(--michroma); /* Nickname em fonte futurista */
+    font-size: 40px;
+    width: 70%;
+}
+
+#campo-senha:focus {
+    outline: none;
+}
+
+label {
+    font-size: 20px;
+    color: var(--azul-neon);
+}
+
+/* --- Parâmetros de Personalização --- */
+.parametro {
+    background-color: var(--preto-fundo);
+    border: 2px solid var(--magenta-neon); /* Borda Magenta Neon */
+    margin-top: 32px;
+    padding: 24px;
+    box-shadow: 0 0 10px var(--magenta-neon); /* Brilho Magenta */
+}
+
+.parametro-titulo {
+    font-family: var(--michroma);
+    font-size: 28px;
+    color: var(--magenta-neon);
+}
+
+.parametro-senha__titulo {
+    font-size: 22px;
+}
+
+.parametro-coluna__senha {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.parametro-senha {
+    width: 90%; /* Ajuste para melhor visualização em dispositivos menores */
+    margin: 0 auto;
+}
+
+/* --- Botões de Tamanho (+ / -) --- */
+.parametro-senha-botoes {
+    display: flex;
+    justify-content: center;
+}
+
+.parametro-senha__botao {
+    background-color: var(--preto-fundo);
+    color: var(--azul-neon);
+    border: 2px solid var(--azul-neon);
+    padding: 16px 24px; /* Ajuste o padding */
+    font-size: 24px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.parametro-senha__botao:hover {
+    background-color: var(--azul-neon);
+    color: var(--preto-fundo);
+}
+
+.parametro-senha__texto {
+    padding: 16px 24px; /* Ajuste o padding */
+    border-top: 2px solid var(--azul-neon);
+    border-bottom: 2px solid var(--azul-neon);
+    margin: 0;
+    font-size: 24px;
+    font-family: var(--michroma);
+}
+
+/* --- Checkboxes de Estilo --- */
+.checkbox {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+    accent-color: var(--magenta-neon); /* Cor do checkbox quando marcado */
+}
+
+/* --- Barra de Unicidade --- */
+.barra {
+    background-color: #333333; /* Fundo da barra cinza */
+    height: 10px; /* Mais fino para um visual moderno */
+    width: 100%;
+}
+
+.forca {
+    height: 10px;
+    position: relative;
+    bottom: 10px;
+    transition: width 0.5s ease; /* Transição suave para a barra */
+}
+
+/* Cores de Unicidade */
+.fraca {
+    width: 25%;
+    background-color: #FF0000; /* Vermelho/Comum */
+}
+
+.media {
+    background-color: #FF9900; /* Laranja/Aceitável */
+    width: 50%;
+}
+
+.forte {
+    background-color: #00FF00; /* Verde/Único */
+    width: 100%;
+}
+
+.parametro-senha-textos {
+    display: flex;
+    justify-content: space-between;
+}
+
+.entropia {
+    color: var(--magenta-neon);
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+
+/* --- Responsividade --- */
+@media screen and (min-width: 768px) {
+    .parametro-coluna__senha {
+        flex-direction: row;
+        gap: 20px; /* Adiciona espaçamento entre as colunas */
+    }
+
+    .parametro-senha {
+        width: 30%; /* Ajuste o width para exibir em 3 colunas */
+    }
+}

@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gerador de Nickname</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <section class="conteudo">
+        <div class="conteudo-titulo">
+            <img src="estrela.svg" alt="ícone de estrela"> 
+            <h2 class="titulo-principal">Gerador de Nicknames</h2>
+            <h3 class="titulo-secundario">Encontre instantaneamente um nome de usuário criativo e único</h3>
+        </div>
+        <div class="conteudo-senha">
+            <label for="nickname">Nickname Sugerido</label>
+            <input name="nickname" type="text" id="campo-senha" readonly>
+        </div>
+        <div class="parametro">
+            <h3 class="parametro-titulo">Personalize seu Nickname</h3>
+            <div class="parametro-coluna__senha">
+                <div class="parametro-senha">
+                    <h4 class="parametro-senha__titulo">Tamanho do Nickname</h4>
+                    <div class="parametro-senha-botoes">
+                        <button class="parametro-senha__botao">-</button>
+                        <p class="parametro-senha__texto">8</p> <button class="parametro-senha__botao">+</button>
+                    </div>
+                </div>
+                <div class="parametro-senha">
+                    <h4 class="parametro-senha__titulo">Estilo</h4>
+                    <div class="parametro-senha-checkbox">
+                        <input name="letras" type="checkbox" class="checkbox" checked>
+                        <label for="letras">Apenas Letras (Ex: SuperHeroi)</label>
+                    </div>
+                    <div class="parametro-senha-checkbox">
+                        <input name="numeros" type="checkbox" class="checkbox">
+                        <label for="numeros">Com Números (Ex: Heroi_99)</label>
+                    </div>
+                    <div class="parametro-senha-checkbox">
+                        <input name="underline" type="checkbox" class="checkbox">
+                        <label for="underline">Com Underscores (Ex: Mega_Player)</label>
+                    </div>
+                    <div class="parametro-senha-checkbox">
+                        <input name="vogais" type="checkbox" class="checkbox">
+                        <label for="vogais">Substituir Vogais (Ex: Pl4y3r)</label>
+                    </div>
+                </div>
+                <div class="parametro-senha">
+                    <h4 class="parametro-senha__titulo">Unicidade</h4>
+                    <div class="barra"></div>
+                    <div class="forca fraca"></div> 
+                    <div class="parametro-senha-textos">
+                        <p>Comum</p>
+                        <p>Aceitável</p>
+                        <p>Único</p>
+                    </div>
+                    <p class="entropia"></p> 
+                </div>
+            </div>
+        </div>
+    </section>
+    <script src="main.js"></script>
+</body>
+
+</html>
